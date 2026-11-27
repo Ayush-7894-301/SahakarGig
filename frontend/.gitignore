@@ -1,0 +1,11 @@
+node_modules
+dist
+dist-ssr
+.DS_Store
+
+# Environment and Secret Files
+.env
+.env.*
+*.env
+*.local
+!.env.example

@@ -1,0 +1,10 @@
+node_modules
+dist
+.DS_Store
+.system_generated
+
+# Environment and Secret Files
+.env
+.env.*
+*.env
+!.env.example
